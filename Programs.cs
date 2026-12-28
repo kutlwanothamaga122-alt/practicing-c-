@@ -1,0 +1,15 @@
+string name = "Kutlwano";
+Console.WriteLine($"Hey, my name is {name} and I am learning C#!");
+Console.WriteLine($"What is your name?");
+string yourName = Console.ReadLine();
+Console.WriteLine($"Nice to meet you, {yourName}!");
+int age = 19;
+Console.WriteLine($"I am {age} years old.");
+Console.WriteLine($"What is your age?");
+string yourAge = Console.ReadLine();
+Console.WriteLine($"cool! I am glad to know that you are {yourAge} years old.");
+Console.WriteLine("Thank you for sharing your information with me!");
+Console.WriteLine("Wait, one more thing before we finish. What is your favorite programming language?");
+string favoriteLanguage = Console.ReadLine();
+Console.WriteLine($"That's great! {favoriteLanguage} is a wonderful programming language.");
+Console.WriteLine($"I hope you enjoy ur learning journey with {favoriteLanguage} and programming in general!");
